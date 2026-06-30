@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FWI Predictor</title>
+
+    <style>
+        body {
+            background: linear-gradient(to right, #74ebd5, #9face6);
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            margin: 50px auto;
+            width: 320px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 15px gray;
+        }
+
+        input {
+            padding: 8px;
+            width: 90%;
+            margin: 6px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="submit"] {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #2980b9;
+        }
+
+        p {
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>🔥 FWI Predictor</h2>
+
+<p><b>Enter values within given ranges</b></p>
+
+<form action="/predict" method="post">
+
+Temperature (20–45 °C):
+<input name="Temperature" type="number" min="20" max="45" required>
+
+RH (10–100 %):
+<input name="RH" type="number" min="10" max="100" required>
+
+Wind Speed (0–20):
+<input name="Ws" type="number" min="0" max="20" required>
+
+Rain (0–10):
+<input name="Rain" type="number" min="0" max="10" step="0.1" required>
+
+FFMC (0–100):
+<input name="FFMC" type="number" min="0" max="100" required>
+
+DMC (0–200):
+<input name="DMC" type="number" min="0" max="200" required>
+
+ISI (0–50):
+<input name="ISI" type="number" min="0" max="50" required>
+
+<br><br>
+<input type="submit" value="Predict">
+
+</form>
+
+</body>
+</html>
